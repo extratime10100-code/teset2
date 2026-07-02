@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Extra Time 90 | ساعات فاخرة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,700&family=Outfit:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ====== NETFLIX INTRO ====== -->
+    <div id="netflixIntro">
+      <div class="intro-bg-overlay"></div>
+      <div class="intro-center">
+        <div class="intro-phase">
+          <div class="phase1-line">
+            <span class="p1-extra">EXTRA</span>
+            <span class="p1-time">TIME</span>
+          </div>
+          <div class="p1-tagline">الوقت الإضافي لأصحاب الطموح</div>
+          <div class="p1-sub">It is oure time </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== MAIN STORE ====== -->
+    <main id="mainStore" class="hidden">
+      <!-- ====== NAVBAR ====== -->
+      <nav class="navbar" id="navbar">
+        <div class="nav-left">
+          <button class="nav-toggle" id="navToggle" aria-label="القائمة">
+            <i class="fas fa-bars"></i>
+          </button>
+          <a href="#" class="nav-logo">+90</a>
+        </div>
+        <div class="nav-center">
+          <span class="nav-brand">EXTRA TIME</span>
+          <span class="nav-tagline">LUXURY TIMEPIECES</span>
+        </div>
+        <div class="nav-right">
+          <button class="nav-cart" id="cartToggle" aria-label="السلة">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- ====== SIDEBAR NAV ====== -->
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <span class="sidebar-logo">+90</span>
+          <button class="sidebar-close" id="sidebarClose">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="#home" class="sidebar-link active"
+            ><i class="fas fa-home"></i> الرئيسية</a
+          >
+          <a href="#catalog" class="sidebar-link"
+            ><i class="fas fa-clock"></i> الكولكشن</a
+          >
+          <a href="#women" class="sidebar-link disabled"
+            ><i class="fas fa-venus"></i> حريمي
+            <span class="badge-soon">قريباً</span></a
+          >
+          <a href="#about" class="sidebar-link"
+            ><i class="fas fa-info-circle"></i> عن الماركة</a
+          >
+          <a href="#contact" class="sidebar-link"
+            ><i class="fas fa-envelope"></i> تواصل معنا</a
+          >
+        </nav>
+        <div class="sidebar-footer">
+          <p>© 2025 Extra Time 90</p>
+          <div class="sidebar-social">
+            <a
+              href="https://www.instagram.com/extra_time__90?igsh=czZleHV5MnEzdmNo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ====== HERO ====== -->
+      <section class="hero-section" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-content">
+          <div class="hero-text-overlay">
+            <div class="hero-eyebrow">✦ مرحباً بك في عالم مختلف</div>
+            <h1 class="hero-headline">
+              أهلاً بيك في عالم<br />
+              <span class="hero-gold">إكسترا تايم</span>
+            </h1>
+            <p class="hero-sub">الوقت بتاعنا بيبدأ لما وقت غيرنا يخلص!</p>
+            <button class="cta-collection-btn" id="scrollToCollectionBtn">
+              <i class="fas fa-arrow-down"></i>
+              <span>شوف الكولكشن</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== ABOUT ====== -->
+      <section class="story-section s1" id="about" data-reveal>
+        <div class="story-image">
+          <div class="img-frame">
+            <img src="OIP.jpg" alt="Luxury Chronograph" />
+            <div class="img-badge">Time is passing </div>
+          </div>
+        </div>
+        <div class="story-text">
+          <div class="section-eyebrow">✦ THE STORY</div>
+          <h2 class="story-heading">روح لا تعرف الدقيقة ٩٠</h2>
+          <p class="story-body">
+            ساعاتنا مش مجرد آلة تحسبلك الوقت، دي بتعبر عن شغفك وروحك اللي
+            مبتهداش لحد دقيقة ٩٠ وأكتر...
+          </p>
+          <p class="story-body">
+            اخترنا كل ساعة من كولكشن إكسترا تايم عشان تقولك: في وقت إضافي دايماً
+            لو عندك الإرادة تلعبه.
+          </p>
+        </div>
+      </section>
+
+      <!-- ====== WOMEN'S SECTION (LOCKED) ====== -->
+      <section class="women-section" id="women" data-reveal>
+        <div class="women-locked">
+          <div class="women-locked-content">
+            <i class="fas fa-venus"></i>
+            <h3>الكولكشن الحريمي</h3>
+            <p>قريباً — تحت التجهيز</p>
+            <div class="women-locked-bar">
+              <div class="women-locked-progress" style="width: 45%"></div>
+            </div>
+            <span class="women-locked-label">جاهزية ٤٥%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== CATALOG ====== -->
+      <section class="catalog-section" id="catalog">
+        <div class="catalog-header" data-reveal>
+          <div class="section-eyebrow center">✦ THE COLLECTION</div>
+          <h2 class="catalog-title">كولكشن إكسترا تايم</h2>
+          <p class="catalog-sub">ساعات فاخرة، كل واحدة بحكاية</p>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+      </section>
+
+      <!-- ====== CONTACT ====== -->
+      <section class="contact-section" id="contact" data-reveal>
+        <div class="contact-container">
+          <div class="contact-info">
+            <div class="section-eyebrow">✦ تواصل معنا</div>
+            <h3>نحن هنا لخدمتك</h3>
+            <p>للاستفسارات أو الطلبات الخاصة، تابعنا على إنستجرام</p>
+            <a
+              href="https://www.instagram.com/extra_time__90?igsh=czZleHV5MnEzdmNo"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-instagram"
+            >
+              <i class="fab fa-instagram"></i>
+              <span>تابعنا على إنستجرام</span>
+            </a>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder">
+              <i class="fas fa-truck"></i>
+              <p>الشحن متاح لاماكن محدودة حالا </p>
+              <small>توصيل سريع وآمن</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== FOOTER ====== -->
+      <footer class="site-footer">
+        <div class="footer-logo">+90</div>
+        <p class="footer-brand">EXTRA TIME | SWISS LUXURY TIMEPIECES</p>
+        <div class="footer-social">
+          <a
+            href="https://www.instagram.com/extra_time__90?igsh=czZleHV5MnEzdmNo"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+        <p class="footer-copy">© 2025 Extra Time 90. كل الحقوق محفوظة.</p>
+        <p class="footer-copy">Designed with  by Dr.Robot</p>
+      </footer>
+    </main>
+
+    <!-- ====== CART SIDEBAR ====== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3><i class="fas fa-shopping-bag"></i> سلة التسوق</h3>
+        <button class="cart-close" id="cartClose">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-body" id="cartBody">
+        <div class="cart-empty" id="cartEmpty">
+          <i class="fas fa-shopping-bag"></i>
+          <p>سلة فارغة</p>
+          <small>أضف منتجات من الكولكشن</small>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+      </div>
+      <div class="cart-footer" id="cartFooter" style="display: none">
+        <div class="cart-total">
+          <span>الإجمالي</span>
+          <span class="cart-total-price" id="cartTotal"
+            >0 <small>جنيه</small></span
+          >
+        </div>
+        <button class="cart-checkout" id="checkoutBtn">إتمام الطلب</button>
+      </div>
+    </aside>
+
+    <!-- ====== CHECKOUT MODAL ====== -->
+    <div class="modal-overlay" id="checkoutModal">
+      <div class="modal-box checkout-modal">
+        <button class="modal-close" id="checkoutClose">
+          <i class="fas fa-times"></i>
+        </button>
+        <div class="modal-icon">📋</div>
+        <h3 class="modal-title">تفاصيل الطلب</h3>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-group">
+            <label>الاسم بالكامل</label>
+            <input
+              type="text"
+              id="customerName"
+              placeholder="أدخل اسمك"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>العنوان</label>
+            <input
+              type="text"
+              id="customerAddress"
+              placeholder="المحافظة - المنطقة - الشارع"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>رقم الهاتف</label>
+            <input
+              type="tel"
+              id="customerPhone"
+              placeholder="مثال: 01060924925"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>ملاحظات (اختياري)</label>
+            <textarea
+              id="customerNotes"
+              placeholder="أي تفاصيل إضافية..."
+            ></textarea>
+          </div>
+          <div class="checkout-summary" id="checkoutSummary"></div>
+          <button type="submit" class="checkout-submit">
+            <i class="fab fa-whatsapp"></i> إرسال الطلب عبر واتساب
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ====== THANK YOU MODAL ====== -->
+    <div class="modal-overlay" id="thankYouModal">
+      <div class="modal-box thank-you-modal">
+        <div class="modal-icon">✅</div>
+        <h3 class="modal-title">شكراً لك!</h3>
+        <p class="modal-text">
+          تم إرسال طلبك بنجاح.<br />
+          سنتواصل معك قريباً لتأكيد الطلب.
+        </p>
+        <button class="thank-you-btn" id="thankYouClose">حسناً</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
